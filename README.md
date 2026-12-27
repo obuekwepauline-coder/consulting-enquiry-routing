@@ -1,18 +1,19 @@
-# Consulting enquiry routing
+# Send each enquiry to the right consulting team
 
-**Platform:** Make
+## The business problem
 
-Turns form responses into ClickUp tasks and emails the matching consulting team.
+Enquiries from a form can be missed or passed to the wrong people.
 
-![Workflow](screenshot.png)
+## How this helps
 
-## How it works
+Designed to give every enquiry a task to follow up and notify the right team.
 
-1. Google Forms watches for responses.
-2. The scenario pauses for 10 seconds.
-3. A ClickUp task is created.
-4. A router emails the Startup Advisory, Growth Strategy or Enterprise Consulting team.
+## What happens
 
-**Tools:** Google Forms, ClickUp, Gmail
+1. Someone submits the enquiry form.
+2. A follow-up task is created.
+3. The Startup, Growth or Enterprise team is emailed.
 
-**Note:** Inactive when captured.
+![How it is built](screenshot.png)
+
+**Built with:** Make
